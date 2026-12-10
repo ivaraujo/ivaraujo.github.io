@@ -166,6 +166,13 @@ footer{
     display: none;
 }
 
+.btn_login{
+    cursor:pointer;
+    background-color: var(--amarelo);
+    width: 100%;
+    max-width: 100px;
+}
+
 /*switch*/
 
 /* #switch{
