@@ -172,6 +172,7 @@ footer{
     font-size: 1.5em;
     font-family: var(--titulo);
     padding: 10px;
+    margin-left: 10px;
     width: 80px;
     transition: all 0.5s;
     border:none;
